@@ -1,0 +1,59 @@
+body {
+    color:rgba(255, 254, 254, 0.993);
+    background:rgb(0, 0, 0);
+    margin:0px;
+    font-family: "𝔻𝕠𝕦𝕓𝕝𝕖 𝕊𝕥𝕣𝕦𝕔𝕜", cursive;
+    margin-bottom: 100px;
+}
+
+header{
+   border-bottom: solid 2px rgb(255, 255, 255);
+   padding: 20px;
+   font-size: 45px;
+}
+
+
+.chamada {
+    background:rgb(189, 144, 201);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.chamada-texto{
+    margin-right:5%;
+}
+
+h1{
+    font-size:50px;
+}
+
+p{
+   font-size: 20px;
+}
+img{
+    height:210;
+}
+
+.categoria-vídeos {
+  display: flex;
+  overflow-x: auto;
+  gap:7px;
+}
+
+.categoria {
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 50px;
+}
+
+.categoria-vídeos img {
+     opacity: 0.5;
+}
+
+.categoria-vídeos img:hover{
+    opacity: 1.0;
+    border: 5px solid white;
+}
+   
